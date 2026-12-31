@@ -1,0 +1,6 @@
+*
+!requirements.txt
+!bloom_institutional_ownership/
+!bloom_institutional_ownership/**
+**/__pycache__/
+**/*.pyc
